@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEGAMANIA – Remake Arcade 8-bit</title>
+  <meta name="description" content="Remake do clássico Megamania do Atari. Destrua ondas de inimigos pixel art e salve a galáxia!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-wrapper">
+    <canvas id="gameCanvas"></canvas>
+    <!-- Overlay de início / game over / pausa -->
+    <div id="overlay" class="overlay active">
+      <div class="overlay-box">
+        <h1 id="overlay-title">MEGAMANIA</h1>
+        <p id="overlay-sub">Defenda a galáxia dos invasores pixelados!</p>
+        <p id="overlay-score" class="hidden"></p>
+        <button id="btn-start">JOGAR</button>
+        <div class="controls-hint">
+          <span>← → Mover</span>
+          <span>ESPAÇO Atirar</span>
+          <span>P Pausar</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

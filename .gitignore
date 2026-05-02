@@ -1,0 +1,41 @@
+# =============================================
+# .gitignore – MEGAMANIA Remake
+# =============================================
+
+# --- Sistema Operacional ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# --- Editores / IDEs ---
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+*~
+
+# --- Variáveis de Ambiente (NUNCA versionar) ---
+.env
+.env.local
+.env.*.local
+*.env
+
+# --- Logs ---
+*.log
+logs/
+npm-debug.log*
+
+# --- Node.js (caso venha a usar build tools) ---
+node_modules/
+dist/
+build/
+.cache/
+.parcel-cache/
+
+# --- Arquivos temporários ---
+*.tmp
+*.temp
+*.bak
